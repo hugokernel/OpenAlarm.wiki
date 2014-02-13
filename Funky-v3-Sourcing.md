@@ -24,7 +24,7 @@
 * [Sparkfun](https://www.sparkfun.com/products/8720)
   * 0.69€ / 1
 
-## BAT2 Support pile CR2032
+### BAT2 Support pile CR2032
 
 * [Aliexpress](http://www.aliexpress.com/item/3V-coin-cell-holder-CR2025-CR2032-battery-holder-10PCS-Universal/1648395820.html)
   * 0.55€ / 10
