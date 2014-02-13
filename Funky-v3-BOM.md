@@ -23,7 +23,7 @@ Sourcing référence :
 | C7 | 100nf | 0402 | 1 | | #F:1759380 |
 | C8, C9 | 22pF | 0402 | 1 | | #F:1856059 |
 | C10 | 1uF | 0402 | 1 | | #F:1759375 |
-| Y1 | 8MHz | CRYSTAL5X3 | 1 | CRYSTAL-SMD-5X3 | | |
+| Y1 | 8MHz | CRYSTAL5X3 | 1 | CRYSTAL-SMD-5X3 | | #F:2368190 (à vérifier) |
 | JP3 | USB-MICROB | USB-MICROB | 1 | | |
 | S2 | !RESET | SWITCH-MOMENTARY-2SMD | 1 | TACTILE_SWITCH_SMD | | #S:COM-08720 |
 | BAT2 | BATTERY20PTH | | 1 | BATTCOM_20MM_PTH | | |
