@@ -1,8 +1,11 @@
+## Liste des composants
+
 | Nom | Valeur | Format | Quantité | Information |
 |---|---|---|---|---|---|---|
 | U3 | ATMEGA32U4-MU | QFN44 | 1 | |
 | Q1 | P-MOSFET | SOT23 | 1 | |
 | IC3 | MCP1703CB | SOT23 | 1 | Low dropout voltage regulator |
+| RFM12 | RFM12 | xxx | 1 | |
 | D1 | Led verte | 0603 | 1 | |
 | D2 | Diode | SOD-323F | 1 | |
 | R1, R4 | 22 | 0402 | 2 | |
@@ -17,10 +20,7 @@
 | Y1 | 8MHz | CRYSTAL5X3 | 1 | CRYSTAL-SMD-5X3 | |
 | JP3 | USB-MICROB | USB-MICROB | 1 | |
 | S2 | !RESET | SWITCH-MOMENTARY-2SMD | 1 | TACTILE_SWITCH_SMD | |
-
-| Nom | Ref Farnell | Ref Digikey |
-|---|---|---|---|---|---|---|
-| 2075855 | ATMEGA32U4-MU-ND |
+| BAT2 | BATTERY20PTH | | 1 | BATTCOM_20MM_PTH | |
 
 ### Optionnel
 
@@ -30,13 +30,9 @@
 | L1 | 10µH | 1210 | 1 |  | | |
 | C3 | 1uf | 0603 | 1 |  | | |
 | C4 | 10µf | 0805 | 1 |  | | |
-| JP1 | M01PTH | M01PTH | 1 | 1X01 | | |
 
+## Sourcing
 
-
-
-Part    Value          Device                Package
-BAT2                   BATTERY20PTH          BATTCOM_20MM_PTH
-JP2     M01PTH         M01PTH                1X01
-RFM12B1 RFM12B_MINPADS RFM12B_MINPADS        RFM12B-MINPADS 
-U$2     AVR-ISP-6-EDGE AVR-ISP-6-EDGE        6PAD_ISP
+| Nom | Ref Farnell | Ref Digikey |
+|---|---|---|---|---|---|---|
+| U3 | 2075855 | ATMEGA32U4-MU-ND |
