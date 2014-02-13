@@ -6,7 +6,7 @@
 | Nom | Valeur | Format | Quantité | Information | Sourcing |
 |---|---|---|---|---|---|---|
 | U3 | ATMEGA32U4-MU | QFN44 | 1 | | #F:2075855, #D:ATMEGA32U4-MU-ND |
-| Q1 | P-MOSFET | SOT23 | 1 | | |
+| Q1 | P-MOSFET | SOT23 | 1 | | #F: 1894738 |
 | IC3 | MCP1703CB | SOT23 | 1 | Low dropout voltage regulator (3.3V version) | #F:2136813 |
 | RFM12 | RFM12 | xxx | 1 | | |
 | D1 | Led verte | 0603 | 1 | | #F:2099223 |
