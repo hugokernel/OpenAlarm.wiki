@@ -1,6 +1,6 @@
 ## Liste des composants
 
-Sourcing référence :
+[Sourcing](Funky-v3-Sourcing) référence :
 * #F : Farnell
 * #D : DigiKey
 * #S : Sparkfun
