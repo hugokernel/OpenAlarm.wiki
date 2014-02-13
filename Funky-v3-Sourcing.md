@@ -16,3 +16,19 @@
 * [Farnell](http://fr.farnell.com/abracon/abm3b-8-000mhz-b2-t/crystal-8mhz-18pf-smd/dp/2368190?Ntt=ABM3B-8.000MHZ-B2-T)
   * 1.52€ / 1
   * 1.21€ / 100
+
+## S2 Switch
+
+* [Aliexpress](http://www.aliexpress.com/item/Small-Batch-100Pcs-lot-4mm-4mm-1-5mm-Copper-Button-Waterproof-Dustproof-SMD-Micro-Push-Button/1645158532.html)
+  * 0.48€ / 100
+* [Sparkfun](https://www.sparkfun.com/products/8720)
+  * 0.69€ / 1
+
+## BAT2 Support pile CR2032
+
+* [Aliexpress](http://www.aliexpress.com/item/3V-coin-cell-holder-CR2025-CR2032-battery-holder-10PCS-Universal/1648395820.html)
+  * 0.55€ / 10
+* [DealExtreme](http://dx.com/p/2032-3v-button-battery-box-5-pcs-black-silver-253908)
+  * 0.44€ / 5
+* [Sparkfun](https://www.sparkfun.com/products/783)
+  * 1.1€ / 1
