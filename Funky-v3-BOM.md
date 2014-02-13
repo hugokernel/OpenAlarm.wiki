@@ -2,7 +2,7 @@
 |---|---|---|---|---|---|---|
 | U3 | ATMEGA32U4-MU | QFN44 | 1 | |
 | Q1 | P-MOSFET | SOT23 | 1 | |
-| IC3 | MCP1703CB | SOT23 | 1 |  Low dropout voltage regulator |
+| IC3 | MCP1703CB | SOT23 | 1 | Low dropout voltage regulator |
 | D1 | Led verte | 0603 | 1 | |
 | D2 | Diode | SOD-323F | 1 | |
 | R1, R4 | 22 | 0402 | 2 | |
