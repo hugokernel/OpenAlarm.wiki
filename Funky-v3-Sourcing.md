@@ -17,7 +17,7 @@
   * 1.52€ / 1
   * 1.21€ / 100
 
-## S2 Switch
+### S2 Switch
 
 * [Aliexpress](http://www.aliexpress.com/item/Small-Batch-100Pcs-lot-4mm-4mm-1-5mm-Copper-Button-Waterproof-Dustproof-SMD-Micro-Push-Button/1645158532.html)
   * 0.48€ / 100
