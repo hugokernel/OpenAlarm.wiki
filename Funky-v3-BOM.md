@@ -5,6 +5,7 @@ Sourcing référence :
 * #D : DigiKey
 * #S : Sparkfun
 * #O : OPL Parts (Seeedstudio)
+* #D : DealExtreme
 
 | Nom | Valeur | Format | Quantité | Information | Sourcing |
 |---|---|---|---|---|---|---|
@@ -26,7 +27,7 @@ Sourcing référence :
 | Y1 | 8MHz | CRYSTAL5X3 | 1 | CRYSTAL-SMD-5X3 | #F:2368190 (à vérifier) |
 | JP3 | USB-MICROB | USB-MICROB | 1 | |
 | S2 | !RESET | SWITCH-MOMENTARY-2SMD | 1 | TACTILE_SWITCH_SMD | #F: 1656433, #S:COM-08720 |
-| BAT2 | BATTERY20PTH | | 1 | BATTCOM_20MM_PTH | |
+| BAT2 | BATTERY20PTH | | 1 | BATTCOM_20MM_PTH | #D:253908 |
 
 ### Optionnel
 
