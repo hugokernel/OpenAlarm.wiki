@@ -11,8 +11,8 @@
 
 ### Y1 CRYSTAL5X3 (8Mhz)
 
-* [Aliexpress](http://www.aliexpress.com/item/20PCS-8MHZ-5032-SMD-active-crystal-8-000MHZ-OSC-8M-5-3-2-Industrial-6M-24m/1255482744.html)
-  * 1€ / 1
+* [Aliexpress](http://www.aliexpress.com/item/Passive-SMD-crystal-oscillator-4-feet-8-000MHZ-8MHZ-8m-5032-5-3-2-resonator/1932080274.html)
+  * 1.9€ / 1 (frais de port inclu)
 * [Farnell](http://fr.farnell.com/abracon/abm3b-8-000mhz-b2-t/crystal-8mhz-18pf-smd/dp/2368190?Ntt=ABM3B-8.000MHZ-B2-T)
   * 1.52€ / 1
   * 1.21€ / 100
