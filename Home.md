@@ -2,13 +2,13 @@ Welcome to the OpenAlarm wiki !
 --
 Bienvenue sur le wiki d'OpenAlarm !
 
-* [Présentation du projet](http://www.digitalspirit.org/blog/index.php/post/2014/01/10/OpenAlarm-%3A-Un-syst%C3%A8me-d-alarme-libre)
-* [Forum](http://forum.madeinfr.org/forum/23/openalarm/)
+Voici un peu de lecture sur la création du projet :
 
-### Modules capteur
+* 1. [Présentation du projet](http://www.digitalspirit.org/blog/index.php/post/2014/01/10/OpenAlarm-%3A-Un-syst%C3%A8me-d-alarme-libre)
+* 2. [Présentation des OpenAlarm Node ](http://www.digitalspirit.org/blog/index.php/post/2015/06/15/Pr%C3%A9sentation-des-OpenAlarm-Node)
+* 3. [OpenAlarm : Le premier OpenAlarm Node est fonctionnel !](http://www.digitalspirit.org/blog/index.php/post/2015/07/22/OpenAlarm-%3A-Le-premier-OpenAlarm-Node-est-fonctionnel)
+* 4. [Mise à jour des OpenAlarm Node : Version 1.5.0](http://www.digitalspirit.org/blog/index.php/post/2015/08/25/Mise-%C3%A0-jour-des-OpenAlarm-Node-%3A-Version-1.5.0)
+* 5. [Les entrailles d'OpenAlarm : Le firmware](http://www.digitalspirit.org/blog/index.php/post/2015/11/16/Les-entrailles-d-OpenAlarm-%3A-Le-firmware)
+* 6. [Les entrailles d'OpenAlarm : Une première interface PC en Python](http://www.digitalspirit.org/blog/index.php/post/2015/11/27/Les-entrailles-d-OpenAlarm-%3A-Une-premi%C3%A8re-interface-PC)
 
-Les premiers modules capteurs seront basés sur des [Funky v3](http://harizanov.com/2013/09/funky-v3/) (évolution des [Funky v2](http://harizanov.com/wiki/wiki-home/funky-sensor-v2/) et [Funky v1](http://harizanov.com/wiki/wiki-home/funky/)) eux même dérivés du projet [JeeNode](http://jeelabs.net/projects/hardware/wiki/JeeNode).
-
-L'avantage de ces modules est leur extrème intégration, ils font 23x22mm, possèdent une dizaine d'entrées / sorties et ont une autonomie très très intéressante (plusieurs mois avec une pile bouton CR2032).
-
-La liste des composants pour fabriquer un Funky v3 est disponible sur cette page : [Funky-v3-BOM](Funky-v3-BOM)
+Un forum consacré à OpenAlarm est disponible sur les forums de Madeinfr : [forum d'OpenAlarm](http://forum.madeinfr.org/forum/23/openalarm/).
